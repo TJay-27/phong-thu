@@ -1,0 +1,18 @@
+sudo ls -l /var/ossec/logs/ - xem tat ca file log
+
+sudo cat /var/ossec/logs/*.log - doc log
+
+sudo tail -f /var/ossec/logs/*.log - xem thoi gian thuc
+
+
+├── alerts.log              → Cảnh báo ở dạng text
+├── alerts.json             → Cảnh báo ở dạng JSON
+├── active-responses.log    → Hành động phản ứng (block IP, kill process, ...)
+├── archives.log            → Tất cả sự kiện đã thu thập
+├── ossec.log               → Log hoạt động & lỗi của agent
+└── upgrade.log             → Log khi agent được nâng cấp
+
+sudo systemctl start wazuh-agent - khoi dong khi can
+ sudo systemctl stop wazuh-agent - tat dich vu
+systemctl status wazuh-agent - xem trang thai
+sudo systemctl enable wazuh-agent - khoi dong lai he thong
